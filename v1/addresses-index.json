@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-23T10:57:50Z",
+ "generated_at": "2026-11-30T11:43:48Z",
  "attribution": "© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)",
  "municipalities": [
   {
@@ -462,7 +462,7 @@
     21.9216
    ],
    "streets": 527,
-   "addresses": 12107,
+   "addresses": 12108,
    "places": 32,
    "villages": 25,
    "city": "Niš"
@@ -621,7 +621,7 @@
     20.00478
    ],
    "streets": 254,
-   "addresses": 7023,
+   "addresses": 7021,
    "places": 50,
    "villages": 12
   },
@@ -755,12 +755,12 @@
    "municipality": "Kostolac",
    "file": "addresses-kostolac.json",
    "bbox": [
-    44.67811,
+    44.67372,
     21.07864,
     44.79223,
     21.3
    ],
-   "streets": 145,
+   "streets": 146,
    "addresses": 3546,
    "places": 8,
    "villages": 5,
@@ -805,7 +805,7 @@
    ],
    "streets": 2485,
    "addresses": 55441,
-   "places": 105,
+   "places": 107,
    "villages": 59
   },
   {
@@ -1054,7 +1054,7 @@
    "bbox": [
     44.26491,
     19.1038,
-    44.48862,
+    44.48592,
     19.26359
    ],
    "streets": 251,
@@ -1230,7 +1230,7 @@
     20.44663
    ],
    "streets": 317,
-   "addresses": 10058,
+   "addresses": 10059,
    "places": 99,
    "villages": 0,
    "city": "Beograd",
@@ -1274,7 +1274,7 @@
     20.06395
    ],
    "streets": 1627,
-   "addresses": 58192,
+   "addresses": 58191,
    "places": 165,
    "villages": 18
   },
@@ -1304,7 +1304,7 @@
     19.38115
    ],
    "streets": 234,
-   "addresses": 8987,
+   "addresses": 8988,
    "places": 9,
    "villages": 8
   },
@@ -1361,7 +1361,7 @@
     20.6217
    ],
    "streets": 1142,
-   "addresses": 30311,
+   "addresses": 30312,
    "places": 85,
    "villages": 14,
    "city": "Beograd",
@@ -1586,7 +1586,7 @@
    "file": "addresses-raska.json",
    "bbox": [
     43.17103,
-    20.34502,
+    20.36155,
     43.76585,
     20.84705
    ],
@@ -1648,7 +1648,7 @@
    ],
    "streets": 715,
    "addresses": 32738,
-   "places": 195,
+   "places": 201,
    "villages": 54
   },
   {
@@ -1677,7 +1677,7 @@
     21.01539
    ],
    "streets": 137,
-   "addresses": 5287,
+   "addresses": 5286,
    "places": 11,
    "villages": 10
   },
@@ -1876,7 +1876,7 @@
     20.48402
    ],
    "streets": 181,
-   "addresses": 4065,
+   "addresses": 4066,
    "places": 10,
    "villages": 0,
    "city": "Beograd",
@@ -1892,7 +1892,7 @@
     19.9104
    ],
    "streets": 1164,
-   "addresses": 46774,
+   "addresses": 46773,
    "places": 73,
    "villages": 38
   },
@@ -2279,7 +2279,7 @@
     20.23436
    ],
    "streets": 154,
-   "addresses": 7852,
+   "addresses": 7853,
    "places": 5,
    "villages": 4
   },
@@ -2336,7 +2336,7 @@
    ],
    "streets": 1138,
    "addresses": 33182,
-   "places": 51,
+   "places": 50,
    "villages": 4,
    "city": "Beograd",
    "belgrade": true
