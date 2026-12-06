@@ -1,0 +1,108 @@
+{
+  "config_version": "trial-1",
+  "plans": {
+    "quick": [
+      {
+        "task": "ping"
+      }
+    ],
+    "full": [
+      {
+        "task": "ping",
+        "config": {
+          "targets": [
+            {
+              "app": "server",
+              "host": "speed.cloudflare.com",
+              "port": 443
+            },
+            {
+              "app": "ai",
+              "host": "api.openai.com",
+              "port": 443
+            },
+            {
+              "app": "ai",
+              "host": "api.anthropic.com",
+              "port": 443
+            },
+            {
+              "app": "whatsapp",
+              "host": "g.whatsapp.net",
+              "port": 443
+            }
+          ],
+          "count": 10,
+          "fail_streak_stop": 3,
+          "dns": true,
+          "timeout_ms": 2000
+        }
+      },
+      {
+        "task": "download",
+        "config": {
+          "duration_s": 10,
+          "connections": 4,
+          "connections_max": 8,
+          "scale_after_s": 2,
+          "scale_threshold_mbps": 100,
+          "sample_ms": 100,
+          "server": "https://speed.cloudflare.com",
+          "load_ping": {
+            "targets": [],
+            "interval_ms": 1000
+          },
+          "display": {
+            "slice_ms": 500,
+            "download_drop_fastest_pct": 10,
+            "download_drop_slowest_pct": 30
+          }
+        }
+      },
+      {
+        "task": "upload",
+        "config": {
+          "duration_s": 10,
+          "connections": 4,
+          "connections_max": 8,
+          "scale_after_s": 2,
+          "scale_threshold_mbps": 100,
+          "sample_ms": 100,
+          "server": "https://speed.cloudflare.com",
+          "load_ping": {
+            "targets": [],
+            "interval_ms": 1000
+          },
+          "display": {
+            "slice_ms": 500,
+            "upload_keep_fastest_pct": 50
+          }
+        }
+      }
+    ]
+  },
+  "snapshot": {
+    "enabled": true,
+    "min_interval_s": 900,
+    "ping": {
+      "count": 3
+    },
+    "dns": true,
+    "reach_every_s": 3600
+  },
+  "fetch_timeout_ms": 2000,
+  "cached_max_age_days": 7,
+  "send_mode": "odmah",
+  "send_wifi_max_wait_h": 24,
+  "send_batch_size": 10,
+  "send_in_background": false,
+  "keep_unsent_days": 30,
+  "intake_url": "",
+  "consent": {
+    "version": "1",
+    "text": "TestAIr meri brzinu i kašnjenje mreže samo kad pokreneš test ili otvoriš aplikaciju, nikad u pozadini."
+  },
+  "enabled": true,
+  "disabled_tasks": [],
+  "disabled_sdk_versions": []
+}
