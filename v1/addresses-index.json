@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T11:43:48Z",
+ "generated_at": "2026-12-07T11:45:00Z",
  "attribution": "© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)",
  "municipalities": [
   {
@@ -181,8 +181,8 @@
    ],
    "streets": 226,
    "addresses": 13450,
-   "places": 300,
-   "villages": 182
+   "places": 306,
+   "villages": 185
   },
   {
    "municipality": "Barajevo",
@@ -477,7 +477,7 @@
     20.45885
    ],
    "streets": 1050,
-   "addresses": 26704,
+   "addresses": 26703,
    "places": 48,
    "villages": 3,
    "city": "Beograd",
@@ -494,7 +494,7 @@
    ],
    "streets": 421,
    "addresses": 10736,
-   "places": 18,
+   "places": 19,
    "villages": 17
   },
   {
@@ -577,7 +577,7 @@
     20.65405
    ],
    "streets": 622,
-   "addresses": 15504,
+   "addresses": 15503,
    "places": 119,
    "villages": 96
   },
@@ -591,7 +591,7 @@
     20.82119
    ],
    "streets": 879,
-   "addresses": 27144,
+   "addresses": 27126,
    "places": 49,
    "villages": 35,
    "city": "Beograd",
@@ -658,7 +658,7 @@
    "file": "addresses-kanjiza.json",
    "bbox": [
     45.93067,
-    19.73631,
+    19.75226,
     46.17594,
     20.07956
    ],
@@ -1260,7 +1260,7 @@
     20.75339
    ],
    "streets": 328,
-   "addresses": 29000,
+   "addresses": 28974,
    "places": 131,
    "villages": 129
   },
@@ -1876,7 +1876,7 @@
     20.48402
    ],
    "streets": 181,
-   "addresses": 4066,
+   "addresses": 4067,
    "places": 10,
    "villages": 0,
    "city": "Beograd",
@@ -2063,7 +2063,7 @@
    ],
    "streets": 1000,
    "addresses": 22950,
-   "places": 396,
+   "places": 397,
    "villages": 214,
    "city": "Užice"
   },
@@ -2393,7 +2393,7 @@
     20.58786
    ],
    "streets": 739,
-   "addresses": 21309,
+   "addresses": 21310,
    "places": 40,
    "villages": 0,
    "city": "Beograd",
