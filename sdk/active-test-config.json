@@ -1,5 +1,5 @@
 {
-  "config_version": "trial-1",
+  "config_version": "trial-2",
   "plans": {
     "quick": [
       {
@@ -89,6 +89,187 @@
     },
     "dns": true,
     "reach_every_s": 3600
+  },
+  "scenarios": {
+    "app_open": {
+      "min_interval_s": 300,
+      "tasks": [
+        {
+          "task": "ping",
+          "config": {
+            "targets": [
+              {
+                "app": "server",
+                "host": "speed.cloudflare.com",
+                "port": 443
+              },
+              {
+                "app": "ai",
+                "host": "api.openai.com",
+                "port": 443
+              },
+              {
+                "app": "ai",
+                "host": "api.anthropic.com",
+                "port": 443
+              },
+              {
+                "app": "whatsapp",
+                "host": "g.whatsapp.net",
+                "port": 443
+              }
+            ],
+            "count": 3,
+            "fail_streak_stop": 3,
+            "dns": true,
+            "timeout_ms": 2000
+          }
+        }
+      ]
+    },
+    "internet_test": {
+      "tasks": [
+        {
+          "task": "ping",
+          "config": {
+            "targets": [
+              {
+                "app": "server",
+                "host": "speed.cloudflare.com",
+                "port": 443
+              },
+              {
+                "app": "ai",
+                "host": "api.openai.com",
+                "port": 443
+              },
+              {
+                "app": "ai",
+                "host": "api.anthropic.com",
+                "port": 443
+              },
+              {
+                "app": "whatsapp",
+                "host": "g.whatsapp.net",
+                "port": 443
+              }
+            ],
+            "count": 10,
+            "fail_streak_stop": 3,
+            "dns": true,
+            "timeout_ms": 2000
+          }
+        },
+        {
+          "task": "download",
+          "config": {
+            "duration_s": 10,
+            "connections": 4,
+            "connections_max": 8,
+            "scale_after_s": 2,
+            "scale_threshold_mbps": 100,
+            "sample_ms": 100,
+            "server": "https://speed.cloudflare.com",
+            "load_ping": {
+              "targets": [],
+              "interval_ms": 1000
+            },
+            "display": {
+              "slice_ms": 500,
+              "download_drop_fastest_pct": 10,
+              "download_drop_slowest_pct": 30
+            }
+          }
+        },
+        {
+          "task": "upload",
+          "config": {
+            "duration_s": 10,
+            "connections": 4,
+            "connections_max": 8,
+            "scale_after_s": 2,
+            "scale_threshold_mbps": 100,
+            "sample_ms": 100,
+            "server": "https://speed.cloudflare.com",
+            "load_ping": {
+              "targets": [],
+              "interval_ms": 1000
+            },
+            "display": {
+              "slice_ms": 500,
+              "upload_keep_fastest_pct": 50
+            }
+          }
+        }
+      ],
+      "then": [
+        "route_check"
+      ]
+    },
+    "quick": {
+      "tasks": [
+        {
+          "task": "ping",
+          "config": {
+            "targets": [
+              {
+                "app": "server",
+                "host": "speed.cloudflare.com",
+                "port": 443
+              },
+              {
+                "app": "ai",
+                "host": "api.openai.com",
+                "port": 443
+              },
+              {
+                "app": "ai",
+                "host": "api.anthropic.com",
+                "port": 443
+              },
+              {
+                "app": "whatsapp",
+                "host": "g.whatsapp.net",
+                "port": 443
+              }
+            ],
+            "count": 10,
+            "fail_streak_stop": 3,
+            "dns": true,
+            "timeout_ms": 2000
+          }
+        }
+      ]
+    },
+    "route_check": {
+      "min_interval_s": 86400,
+      "tasks": [
+        {
+          "task": "traceroute",
+          "config": {
+            "targets": [
+              {
+                "app": "ai",
+                "host": "api.openai.com",
+                "port": 443
+              },
+              {
+                "app": "ai",
+                "host": "api.anthropic.com",
+                "port": 443
+              },
+              {
+                "app": "whatsapp",
+                "host": "g.whatsapp.net",
+                "port": 443
+              }
+            ],
+            "max_hops": 20,
+            "timeout_ms": 1000
+          }
+        }
+      ]
+    }
   },
   "fetch_timeout_ms": 2000,
   "cached_max_age_days": 7,
